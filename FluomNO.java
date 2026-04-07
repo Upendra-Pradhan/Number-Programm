@@ -3,7 +3,7 @@ package Com.My_Package.java.Number;
 public class FluomNO {
     public static void main(String[] args) {
         int num = 56;
-        int temp = num;       // store original number
+        int temp = num;      
         int product = 1, sum = 0, last = 0;
 
         while(num != 0) {

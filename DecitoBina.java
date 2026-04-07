@@ -8,7 +8,7 @@ public class DecitoBina {
 		  while(dec!=0) {
 			  bin+=(dec%2)*pow;
 			  dec/=2;
-			  pow*=2; // /10
+			  pow*=2; 
 			  
 		  }
 		  return bin;
